@@ -1,0 +1,9 @@
+{
+  "name": "MangaVerse \u2014 Official Manga & Manhwa Library",
+  "short_name": "MangaVerse",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0d15",
+  "theme_color": "#11111b",
+  "icons": []
+}

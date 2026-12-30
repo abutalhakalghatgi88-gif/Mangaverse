@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11111b">
+<meta name="description" content="MangaVerse — discover manga and manhwa from official reading platforms.">
+<link rel="manifest" href="manifest.json">
+<title>MangaVerse — Read Officially</title>
+<style>
+:root{color-scheme:dark;--bg:#0d0d15;--panel:#171722;--panel2:#20202d;--text:#f5f3ff;--muted:#a6a3b5;--line:#302e40;--accent:#a78bfa;--accent2:#6d5ce7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b1730 0,#0d0d15 48%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{position:sticky;top:0;z-index:5;background:#10101beF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 16px}
+.top{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;font-size:21px;letter-spacing:-.7px}.brand span{color:var(--accent)}.sub{color:var(--muted);font-size:12px}
+button,input,select{font:inherit}button{border:0;border-radius:12px;padding:10px 13px;background:var(--accent2);color:white;font-weight:700;cursor:pointer}button.secondary{background:var(--panel2);border:1px solid var(--line)}button:active{transform:scale(.98)}
+main{max-width:1100px;margin:auto;padding:20px 16px 90px}.hero{background:linear-gradient(125deg,#29204a,#18182a 60%,#172b36);border:1px solid #40365e;border-radius:22px;padding:22px;margin-bottom:22px;overflow:hidden}.eyebrow{color:#c4b5fd;text-transform:uppercase;letter-spacing:1.5px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(27px,6vw,42px);line-height:1.08;margin:8px 0}.hero p{color:#d0ccdc;max-width:600px;margin:0 0 16px}.tools{display:flex;gap:9px;flex-wrap:wrap}.searchrow{display:flex;gap:9px;margin:18px 0}.searchrow input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 14px;outline:none}.searchrow input:focus{border-color:var(--accent)}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:24px 0 12px}.sectionhead h2{font-size:19px;margin:0}.sectionhead small{color:var(--muted)}.filters{display:flex;gap:7px;overflow:auto;padding-bottom:5px}.chip{white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:8px 12px;border-radius:999px}.chip.active{background:#33275a;color:#e9ddff;border-color:#7057b8}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}.cover{height:145px;display:flex;align-items:end;padding:12px;background:linear-gradient(145deg,var(--c1),var(--c2));position:relative}.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080811aa,transparent 70%)}.cover .art{font-size:50px;filter:drop-shadow(0 5px 8px #0008);z-index:1}.cover .tag{position:absolute;right:9px;top:9px;z-index:2;background:#111b;color:#eee;padding:4px 7px;border-radius:7px;font-size:10px}.info{padding:11px}.info h3{font-size:14px;margin:0 0 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta{color:var(--muted);font-size:11px;margin-bottom:9px}.info button{width:100%;padding:8px;font-size:12px}
+.platforms{display:grid;grid-template-columns:1fr;gap:10px}.platform{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px}.logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:900;background:#29243d;color:#d8c7ff;font-size:17px;flex:none}.platform b{display:block}.platform small{color:var(--muted)}.platform a{margin-left:auto;color:#c4b5fd;text-decoration:none;font-size:12px;font-weight:700;white-space:nowrap}
+.notice{background:#211d31;border:1px solid #44365f;border-radius:14px;padding:14px;color:#d8d1e8;font-size:13px;margin-top:16px}.notice strong{color:#fff}.empty{color:var(--muted);text-align:center;padding:25px;grid-column:1/-1}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:8;background:#11111bee;backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 5px calc(8px + env(safe-area-inset-bottom))}nav button{background:transparent;color:var(--muted);font-size:11px;padding:7px 12px}nav button.active{color:#d7c5ff;background:#29213f}
+.modal{display:none;position:fixed;inset:0;z-index:20;background:#000b;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.dialog{max-width:440px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.dialog h2{margin-top:0}.dialog p{color:var(--muted)}.dialog .actions{display:flex;gap:8px;flex-wrap:wrap}.dialog a{color:#d2c2ff}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:25px 0}
+@media(min-width:650px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.cover{height:190px}.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:30px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div><div class="brand">MANGA<span>VERSE</span></div><div class="sub">Discover • Read • Keep your place</div></div><button class="secondary" id="installBtn" hidden>Install app</button></div></header>
+<main>
+<section class="hero"><div class="eyebrow">Your reading universe</div><h1>Find your next<br>great story.</h1><p>Explore manga and manhwa, then continue reading through the official publishers and platforms.</p><div class="tools"><button onclick="document.getElementById('search').focus()">Explore library</button><button class="secondary" onclick="showOffline()">Offline guide</button></div></section>
+<div class="searchrow"><input id="search" type="search" placeholder="Search titles or genres…" aria-label="Search titles"><button class="secondary" id="clear">Clear</button></div>
+<div class="filters" id="filters"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Manga">Manga</button><button class="chip" data-filter="Manhwa">Manhwa</button><button class="chip" data-filter="Action">Action</button><button class="chip" data-filter="Fantasy">Fantasy</button><button class="chip" data-filter="Romance">Romance</button></div>
+<div class="sectionhead"><h2 id="sectionTitle">Popular picks</h2><small id="count"></small></div>
+<section class="grid" id="catalog"></section>
+<div class="sectionhead"><h2>Official reading platforms</h2><small>Open publisher websites</small></div>
+<section class="platforms">
+<div class="platform"><div class="logo">M+</div><div><b>MANGA Plus</b><small>Shueisha manga</small></div><a href="https://mangaplus.shueisha.co.jp/" target="_blank" rel="noopener">Visit ↗</a></div>
+<div class="platform"><div class="logo">W</div><div><b>WEBTOON</b><small>Manhwa and webcomics</small></div><a href="https://www.webtoons.com/" target="_blank" rel="noopener">Visit ↗</a></div>
+<div class="platform"><div class="logo">T</div><div><b>Toonsutra</b><small>Comics and webtoons</small></div><a href="https://toonsutra.com/" target="_blank" rel="noopener">Visit ↗</a></div>
+<div class="platform"><div class="logo">V</div><div><b>VIZ</b><small>Official manga catalogue</small></div><a href="https://www.viz.com/" target="_blank" rel="noopener">Visit ↗</a></div>
+</section>
+<div class="notice"><strong>About offline reading</strong><br>This website can be installed and its interface can work offline after it is hosted as a PWA. Manga chapters remain on their official platforms: use each platform's own download/offline feature when available. This site does not copy, host, or bypass publisher content protections.</div>
+<footer>MangaVerse is an independent discovery interface, not affiliated with the publishers listed above.</footer>
+</main>
+<nav><button class="active" data-tab="Home">⌂<br>Home</button><button data-tab="Discover">⌕<br>Discover</button><button data-tab="Platforms">▣<br>Platforms</button><button data-tab="Offline">↓<br>Offline</button></nav>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="dialog"><h2 id="modalTitle">Offline reading</h2><p id="modalText"></p><div class="actions"><button id="modalClose" class="secondary">Close</button></div></div></div>
+<script>
+const titles=[
+{name:"One Piece",type:"Manga",genre:"Adventure · Action",tags:["Manga","Action"],art:"☠️",c1:"#344c62",c2:"#172334",platform:"MANGA Plus",url:"https://mangaplus.shueisha.co.jp/"},
+{name:"Spy x Family",type:"Manga",genre:"Comedy · Action",tags:["Manga","Action"],art:"🕵️",c1:"#b28a62",c2:"#46344c",platform:"MANGA Plus",url:"https://mangaplus.shueisha.co.jp/"},
+{name:"Dandadan",type:"Manga",genre:"Supernatural · Action",tags:["Manga","Action"],art:"👽",c1:"#7c527e",c2:"#272447",platform:"MANGA Plus",url:"https://mangaplus.shueisha.co.jp/"},
+{name:"Naruto",type:"Manga",genre:"Adventure · Action",tags:["Manga","Action"],art:"🍥",c1:"#d47c42",c2:"#633b32",platform:"VIZ",url:"https://www.viz.com/"},
+{name:"Tower of God",type:"Manhwa",genre:"Fantasy · Adventure",tags:["Manhwa","Fantasy"],art:"🗼",c1:"#547d91",c2:"#202b4d",platform:"WEBTOON",url:"https://www.webtoons.com/"},
+{name:"The God of High School",type:"Manhwa",genre:"Action · Fantasy",tags:["Manhwa","Action","Fantasy"],art:"🥋",c1:"#b16c4f",c2:"#432d4c",platform:"WEBTOON",url:"https://www.webtoons.com/"},
+{name:"Lore Olympus",type:"Manhwa",genre:"Romance · Fantasy",tags:["Manhwa","Romance","Fantasy"],art:"🌸",c1:"#9d648f",c2:"#3b3155",platform:"WEBTOON",url:"https://www.webtoons.com/"},
+{name:"Omniscient Reader",type:"Manhwa",genre:"Fantasy · Action",tags:["Manhwa","Fantasy","Action"],art:"📖",c1:"#5c648f",c2:"#25233e",platform:"WEBTOON",url:"https://www.webtoons.com/"}
+];
+let active="All";
+function render(){let q=document.getElementById("search").value.toLowerCase();let list=titles.filter(t=>(active==="All"||t.type===active||t.tags.includes(active))&&(t.name.toLowerCase().includes(q)||t.genre.toLowerCase().includes(q)));document.getElementById("catalog").innerHTML=list.length?list.map(t=>`<article class="card"><div class="cover" style="--c1:${t.c1};--c2:${t.c2}"><span class="art">${t.art}</span><span class="tag">${t.type}</span></div><div class="info"><h3>${t.name}</h3><div class="meta">${t.genre}</div><button onclick="openTitle('${t.name.replaceAll("'","")}','${t.platform}','${t.url}')">Read officially ↗</button></div></article>`).join(""):'<div class="empty">No titles found. Try another search.</div>';document.getElementById("count").textContent=list.length+" titles";}
+function openTitle(name,platform,url){document.getElementById("modalTitle").textContent=name;document.getElementById("modalText").innerHTML=`Find this title on <strong>${platform}</strong>. Availability and chapter access depend on the publisher and your region. <br><br><a href="${url}" target="_blank" rel="noopener">Open official platform ↗</a>`;document.getElementById("modal").classList.add("show")}
+function showOffline(){document.getElementById("modalTitle").textContent="Read offline";document.getElementById("modalText").textContent="Install this website to keep the MangaVerse interface available offline. To read actual chapters offline, download them inside an official app whenever that platform offers downloads. Browser access to official chapters may still require internet.";document.getElementById("modal").classList.add("show")}
+document.getElementById("modalClose").onclick=()=>document.getElementById("modal").classList.remove("show");
+document.getElementById("modal").onclick=e=>{if(e.target.id==="modal")e.currentTarget.classList.remove("show")};
+document.getElementById("search").oninput=render;document.getElementById("clear").onclick=()=>{document.getElementById("search").value="";render()};
+document.getElementById("filters").onclick=e=>{if(e.target.dataset.filter){active=e.target.dataset.filter;document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("active",b===e.target));render()}};
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));let tab=b.dataset.tab;if(tab==="Platforms")document.querySelector(".platforms").scrollIntoView({behavior:"smooth"});else if(tab==="Offline")showOffline();else if(tab==="Discover")document.getElementById("search").focus();else window.scrollTo({top:0,behavior:"smooth"})});
+let deferredPrompt;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;let b=document.getElementById("installBtn");b.hidden=false;b.onclick=async()=>{deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;b.hidden=true}});
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+render();
+</script>
+</body></html>
